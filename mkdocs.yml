@@ -1,12 +1,14 @@
 site_name: Bruno's Bricolage Lab
 site_description: "Proof of Work — Super Individual Workshop, Week 4"
 site_author: "Bruno (chiKeka)"
-site_url: https://chikeka.github.io/bricolage-portfolio/
+site_url: https://bricolage.brunochikeka.com/
 repo_url: https://github.com/chiKeka/bricolage
 repo_name: chiKeka/bricolage
 
 theme:
   name: material
+  logo: assets/brand/bruno-mark.svg
+  favicon: favicon.ico
   palette:
     - scheme: default
       primary: indigo
